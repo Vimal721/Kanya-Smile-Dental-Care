@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" role="img" aria-label="Dr. Shalini Devadas">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0E6B7A"/><stop offset="1" stop-color="#BFE6DF"/></linearGradient></defs>
+<rect width="400" height="480" fill="url(#g)"/>
+<path d="M60 480c0-100 60-150 140-150s140 50 140 150Z" fill="#fff"/>
+<path d="M170 335l30 60 30-60" fill="none" stroke="#0B5563" stroke-width="6"/>
+<rect x="175" y="270" width="50" height="70" rx="20" fill="#CF9A78"/>
+<ellipse cx="200" cy="205" rx="70" ry="82" fill="#CF9A78"/>
+<path d="M128 195c0-70 40-95 74-95s70 28 70 95c-14-34-36-48-72-48s-58 14-72 48Z" fill="#2b2b33"/>
+<text x="200" y="455" text-anchor="middle" font-family="Georgia,serif" font-size="26" fill="#0B5563" font-weight="bold">SD</text>
+</svg>
